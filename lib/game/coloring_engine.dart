@@ -1,7 +1,7 @@
 import 'dart:math' as math;
 
-import '../core/level_plan.dart';
-import '../core/rng.dart';
+import 'package:studio_core/core/level_plan.dart';
+import 'package:studio_core/core/rng.dart';
 import 'kids_geom.dart';
 
 /// Crayon box: (hex, en, tr)
